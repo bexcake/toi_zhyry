@@ -1,0 +1,21 @@
+# an example of application-local configuration file. Data should be replaced with real values
+spring:
+  datasource:
+    username: user
+    password: password
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: email@gmail.com
+    password: abcd abcd abcd abcd
+
+app:
+  jwt:
+    secret: secret
+    expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+  mail:
+    from: email@gmail.com
+    enabled: true
+  google:
+    client-id: your-google-client-id.apps.googleusercontent.com
